@@ -31,8 +31,8 @@ goedgezind_speellijst: "<br><span style=\"color: black; background-color: white;
   Walburg in <strong>Hamont-Achel</strong>  <a href=\"https://apps.ticketmatic.com/widgets/hamontachel/flow/verkoop?event=264486120822&l=nl#!/addtickets\"
   style=\"color: black; background-color: white;\"> Tickets</a>\n<br>17/02/27 in Cinema
   Plaza in <strong>Duffel</strong>  //  <a href=\"https://www.cinema-plaza.be/programma\"
-  style=\"color: black; background-color: white;\"> Tickets binnenkort online</a>\n<br>19/02/27
-  in Cultuurhuis <strong>Stekene</strong>  //  <a href=\"https://www.cultuurhuisstekene.be/activiteiten/goedgezind-en-flink-roosje-pertz\"
+  style=\"color: black; background-color: white;\"> Tickets</a>\n<br>19/02/27 in Cultuurhuis
+  <strong>Stekene</strong>  //  <a href=\"https://www.cultuurhuisstekene.be/activiteiten/goedgezind-en-flink-roosje-pertz\"
   style=\"color: black; background-color: white;\"> Uitverkocht - wachtlijst </a>\n<br>10/03/27
   <strong style=\"color: black; background-color: white;\">EXTRA SHOW</strong> \nin
   GC Gasthuis in <strong>Wijnegem</strong> //  \n<a href=\"https://gasthuis.wijnegem.be/programma/voorstellingen/goedgezind-en-flink-1706/?lid=887\"
