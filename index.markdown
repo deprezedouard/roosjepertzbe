@@ -29,7 +29,7 @@ goedgezind_speellijst: "<br><span style=\"color: black; background-color: white;
   in Zaal De Dreef in <strong>Vorselaar</strong>  //  <a href=\"https://roosjepertz.eventsquare.store/nl/eew3cnnh5zdv/n64xctlodkgs\"
   style=\"color: black; background-color: white;\"> Tickets</a>\n<br>12/02/27 in Cinema
   Walburg in <strong>Hamont-Achel</strong>  <a href=\"https://apps.ticketmatic.com/widgets/hamontachel/flow/verkoop?event=264486120822&l=nl#!/addtickets\"
-  style=\"color: black; background-color: white;\"> Tickets</a>\n<br>17/02/27 in Cinema
+  style=\"color: black; background-color: white;\"> Tickets</a>\n<br>18/02/27 in Cinema
   Plaza in <strong>Duffel</strong>  //  <a href=\"https://www.cinema-plaza.be/programma/roosje-pertz-goedgezind-flink\"
   style=\"color: black; background-color: white;\"> Tickets</a>\n<br>19/02/27 in Cultuurhuis
   <strong>Stekene</strong>  //  <a href=\"https://www.cultuurhuisstekene.be/activiteiten/goedgezind-en-flink-roosje-pertz\"
@@ -51,22 +51,8 @@ goedgezind_speellijst: "<br><span style=\"color: black; background-color: white;
   De Borre in <strong>Bierbeek</strong>   // <a href=\"https://www.deborre.be/cultuur/roosje-pertz\"
   style=\"color: black; background-color: white;\">Uitverkocht</a>"
 speellijst_titel: Line-ups en MC
-speellijst: "<br><strong>17/10/26</strong>  Goedgezind & Flink (zonder decor) in <strong>Boechout</strong>
-  //  <a href=\"https://www.boechout.be/agenda/e/goedgezind-en-flink/4eba1b5b-8145-47cd-98da-e3083802e363\"
-  style=\"color: black; background-color: white;\"> Tickets</a>\n<br><strong>24/10/26</strong>
-  \ 45' in line-up met Koen Dewulf, Jelle Beeckman en Gery La Boule in <strong>Zaventem</strong>
-  \n<br><strong>05/11/26</strong>  support Iwein Segers in <strong>Rijkevorsel</strong>
-  //  <a href=\"https://www.desinger.be/nl/programma/5-11-2026/iwein-segers\" style=\"color:
-  black; background-color: white;\"> Tickets</a>\n<br><strong>08/11/26</strong>  45'
-  set in Wolinski comedy club in  <strong>Brugge</strong> //  <a href=\"https://www.ticketsbrugge.be/nl/events/pieter-verelst-en-roosje-pertz-live-in-wolinski?show=15886859\"
-  style=\"color: black; background-color: white;\"> Tickets</a>\n<br><strong>24/11/26</strong>
-  \ 45' bij <strong>Vayamundo Oostende</strong> //  <a href=\"https://comedy-oostende.weticket.io/november\"
-  style=\"color: black; background-color: white;\"> Tickets</a>\n<br><strong>25/11/26</strong>
-  \ 45' bij <strong>Korfbal Leuven</strong> \n<strong>02/12/26</strong> 30' set in
-  line-up met Linda Laat Los en Nele Goossens in <strong>Velm</strong> //  Uitverkocht\n<br><strong>17/12/26</strong>
-  \ 25' in line-up met Ygor uit Popering, Joost Van Hyfte  en MC Jelle Beeckman in
-  <strong>Deinze</strong> <br>\n<strong>14/01/27</strong>  MC Palaver comedy in <strong>Minard
-  in Gent</strong> //  <a href=\"https://minard.be/voorstelling/edouard-de-prez-9-jaar-palaver-live/\"
+speellijst: "<strong>14/01/27</strong>  MC Palaver comedy in <strong>Minard in Gent</strong>
+  //  <a href=\"https://minard.be/voorstelling/edouard-de-prez-9-jaar-palaver-live/\"
   style=\"color: black; background-color: white;\"> Tickets</a>\n<br><strong>26/02/27</strong>
   \ 20' set in line-up met Koen Dewulf, Thomas Smith en Ygor uit Poperinge in <strong>cc
   Stroming Berlare</strong> \n<br><strong>27/02/27</strong>  Goedgezind & Flink zonder
