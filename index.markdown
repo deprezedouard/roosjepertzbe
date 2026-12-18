@@ -42,22 +42,23 @@ goedgezind_speellijst: "<br><span style=\"color: black; background-color: white;
   in CC De Ploter in <strong>Ternat</strong>   //  <a href=\"https://www.ccdeploter.be/roosje-pertz\"
   style=\"color: black; background-color: white;\"> Tickets</a>\n<br>18/03/27 <strong
   style=\"color: black; background-color: white;\">NIEUW</strong> in Gravenhof in
-  <strong>Hoboken</strong>   //  <a href=\"https://gravenhof.antwerpen.be/programma\"
-  style=\"color: black; background-color: white;\"> Tickets binnenkort online</a>\n<br>22/04/27
-  in CC Den Amer in <strong>Diest</strong>   //  <a href=\"https://apps.ticketmatic.com/widgets/cc_diest/addtickets?accesskey=4b1010ceb643ecc95f3d72b8&event=13597&flow=returnorcheckout&l=nl&returnurl=https%3A%2F%2Fticketshop.ticketmatic.com%2Fcc_diest%2Fshop%2Freturn%3Fl%3Dnl&saleschannelid=10002&signature=9f79cc188be393ca21037c7ab9595a6d57bd51ab520ce30e6f00646b5adcd3d1&skinid=10000#!/addtickets\"
+  <strong>Hoboken</strong>   //  <a href=\"https://gravenhof.antwerpen.be/goedgezind-and-flink\"
+  style=\"color: black; background-color: white;\"> Tickets</a>\n<br>22/04/27 in CC
+  Den Amer in <strong>Diest</strong>   //  <a href=\"https://apps.ticketmatic.com/widgets/cc_diest/addtickets?accesskey=4b1010ceb643ecc95f3d72b8&event=13597&flow=returnorcheckout&l=nl&returnurl=https%3A%2F%2Fticketshop.ticketmatic.com%2Fcc_diest%2Fshop%2Freturn%3Fl%3Dnl&saleschannelid=10002&signature=9f79cc188be393ca21037c7ab9595a6d57bd51ab520ce30e6f00646b5adcd3d1&skinid=10000#!/addtickets\"
   style=\"color: black; background-color: white;\"> Uitverkocht</a>\n<br>21/05/27
   in CC <strong>Torhout</strong>   //  <a href=\"https://www.visittorhout.be/goedgezind\"
   style=\"color: black; background-color: white;\"> Tickets</a>\n<br>26/05/27 in CC
   De Borre in <strong>Bierbeek</strong>   // <a href=\"https://www.deborre.be/cultuur/roosje-pertz\"
   style=\"color: black; background-color: white;\">Uitverkocht</a>"
 speellijst_titel: Line-ups en MC
-speellijst: "<strong>14/01/27</strong>  MC Palaver comedy in <strong>Minard in Gent</strong>
-  //  <a href=\"https://minard.be/voorstelling/edouard-de-prez-9-jaar-palaver-live/\"
+speellijst: "<br><strong>16/01/27</strong>  set in Dinsdagclub in <strong>cc Tessenderlo</strong>
+  \n<br><strong>26/02/27</strong>  20' set in line-up met Koen Dewulf, Thomas Smith
+  en Ygor uit Poperinge in <strong>cc Stroming Berlare</strong> \n<br><strong>27/02/27</strong>
+  \ Goedgezind & Flink zonder decor in <strong>Theatergarage Borgerhout</strong> //
+  \ <a href=\"https://www.theatergarage.be/het-programma/roosje-pertz-goedgezind-flink\"
   style=\"color: black; background-color: white;\"> Tickets</a>\n<br><strong>26/02/27</strong>
-  \ 20' set in line-up met Koen Dewulf, Thomas Smith en Ygor uit Poperinge in <strong>cc
-  Stroming Berlare</strong> \n<br><strong>27/02/27</strong>  Goedgezind & Flink zonder
-  decor in <strong>Theatergarage Borgerhout</strong> //  <a href=\"https://www.theatergarage.be/het-programma/roosje-pertz-goedgezind-flink\"
-  style=\"color: black; background-color: white;\"> Tickets</a>\n<br><strong>27/03/27</strong>
+  \ 25' set in line-up met Koen Dewulf, Jan Linssen en Thomas Smith in <strong>Gildezaal
+  Holsbeek</strong> \n<br><strong>06/03/27</strong>  45' set in 't Gewent in <strong>Sint-Katelijne-Waver</strong>\n<br><strong>27/03/27</strong>
   \ 45' set bij <strong>Kleurstof Atelier Aalter</strong> //  <a href=\"https://www.kleurstof.be/event-details/comedy-kleurstof-met-roosje-pertz\"
   style=\"color: black; background-color: white;\"> Tickets</a>\n<br><strong>15/04/2027</strong>
   \ 45' set bij <strong>Brouwcompagnie Antwerpen</strong> \n<br><strong>17/04/2027</strong>
